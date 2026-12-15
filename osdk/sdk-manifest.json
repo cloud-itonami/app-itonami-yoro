@@ -1,0 +1,82 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-yoro-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiYoro",
+  "ontologySha256": "fed8b51c1d27a5e350ae38d84509353b50455e7d7e600484f35463ccea220ab3",
+  "ontologyMetadataSha256": "f63055b420ba18efec3b0546f8afb3067a75e1c6150b573bb2766c1d589090aa",
+  "sdkTreeSha256": "67ecac1fdc3a8a0fa85909074806394d0f3e5cbcdb8d478e478a96be77752779",
+  "fileCount": 18,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "43d31278693c0f31fdcbe94dc5ee597e9fe1a82a8ba91212560e93df85155cd0"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "0e3f200c25fd9afac5236de489fe92224421c229bf71997b67ba464f99b27f14"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "abefa6a0afb355408a166b73762453a37d70b58482c690b5736d9f23b5fdea39"
+    },
+    {
+      "path": "sdk/ontology/actions/createYoroProduct.ts",
+      "sha256": "d39f48ee7fb79c2114f42105b0d29fc391cc9070c3c96cfc378e42226eea6c81"
+    },
+    {
+      "path": "sdk/ontology/actions/initiateAozoraDeployment.ts",
+      "sha256": "8334fd5424da6ffe22ad8ab0f0e1641e117014ba1018881c33a7c541230028fb"
+    },
+    {
+      "path": "sdk/ontology/actions/issueRepositoryNotice.ts",
+      "sha256": "2d1ba7e2c514ca4d4a75d13a0c024ab4a65b817de6a0e8e54eaffdf7cacba3e2"
+    },
+    {
+      "path": "sdk/ontology/actions/registerPlatformActor.ts",
+      "sha256": "e0f0e67669e015342c5f6d34d032ab864a35fb45b9f955da0a7feb968d759110"
+    },
+    {
+      "path": "sdk/ontology/actions/suspendPlatformActor.ts",
+      "sha256": "93e2b2e7fe2ac900677acbfb4926ce955ad0fa10c59b7698f8fb9e9f0d4dc58b"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "62b718fd825dd604e59c0e5549e9b6e31c0d183b5d23efae2e1c56be880c0a40"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "0f0e460a7865e51330bf4b7b541f0b6a1c915d20b1ae912bafacb92f2ea3b226"
+    },
+    {
+      "path": "sdk/ontology/objects/ActorManifest.ts",
+      "sha256": "832709fe7b913878eba285061953145254c039614e3a92fcc4c988a27e1ef9aa"
+    },
+    {
+      "path": "sdk/ontology/objects/AozoraDeployment.ts",
+      "sha256": "ea9ff40c82a723c7323c11b5ba447b20c3a85d88b5483f71f8aabe83909b8a06"
+    },
+    {
+      "path": "sdk/ontology/objects/PlatformActor.ts",
+      "sha256": "9e834a10a6209b75bd19ba470a8afabe75f00118341200f0362474809620dfd2"
+    },
+    {
+      "path": "sdk/ontology/objects/RepositoryNotice.ts",
+      "sha256": "03750e80cbe49192d8ab1e4f8c606775501bc0d793613b9f75d1f147d1b47a06"
+    },
+    {
+      "path": "sdk/ontology/objects/YoroProduct.ts",
+      "sha256": "1d081d7518b350606e595cdcac429c520e87dd1ae31ff2b0eae41a06b4777635"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
